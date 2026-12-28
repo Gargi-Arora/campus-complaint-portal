@@ -1,0 +1,241 @@
+text,category
+water heater not working in my hostel room,hostel
+ceiling fan broken in room,hostel
+bathroom tap is leaking in hostel,hostel
+room door lock is jammed,hostel
+hostel washroom is not cleaned,hostel
+mess food is cold at dinner,mess
+found an insect in the dal,mess
+breakfast is served very late,mess
+chapati is undercooked,mess
+mess plates are dirty,mess
+wifi not working in hostel,wifi
+internet is very slow at night,wifi
+cannot connect to college network,wifi
+router on second floor is off,wifi
+wifi password is not accepted,wifi
+projector not working in class,classroom
+broken benches in lecture hall,classroom
+classroom lights are not turning on,classroom
+whiteboard is damaged,classroom
+AC not cooling in the lab,classroom
+street light near gate is off at night,safety
+stranger entered the campus,safety
+exposed electric wire near stairs,safety
+no guard at the back gate,safety
+stray dogs chasing students,safety
+library books are not available,other
+scholarship form is delayed,other
+ID card not issued yet,other
+college bus is always late,other
+sports equipment is missing,other
+no water supply in hostel since morning,hostel
+room window glass is broken,hostel
+tube light in my room is fused,hostel
+cupboard door has come off,hostel
+bed frame in room is damaged,hostel
+mattress is torn and dirty,hostel
+cockroaches in the hostel room,hostel
+drain in washroom is blocked,hostel
+flush is not working in toilet,hostel
+geyser gives only cold water,hostel
+seepage on room wall,hostel
+roof is leaking during rain,hostel
+water cooler on hostel floor is broken,hostel
+washing machine is out of order,hostel
+hostel corridor is full of garbage,hostel
+power socket in room is loose,hostel
+room cooler is making loud noise,hostel
+study table in room is broken,hostel
+no drinking water on third floor,hostel
+warden office is closed during hours,hostel
+hostel room allotment not done yet,hostel
+mosquitoes in hostel rooms,hostel
+curtain rod fell down,hostel
+mirror in washroom is cracked,hostel
+water tank is overflowing,hostel
+mere room ka pankha kharab hai,hostel
+hostel me paani nahi aa raha,hostel
+washroom bahut ganda hai,hostel
+room ka darwaza band nahi hota,hostel
+geyser kaam nahi kar raha,hostel
+dustbins are not emptied on our floor,hostel
+bathroom door latch is broken,hostel
+frequent power cuts in hostel block,hostel
+laundry area has no water,hostel
+terrace door of hostel is stuck,hostel
+food is too oily every day,mess
+same sabzi repeated all week,mess
+rice was not cooked properly,mess
+milk smelled sour in the morning,mess
+hair found in my food,mess
+mess staff is rude to students,mess
+food finishes before everyone gets it,mess
+drinking water in mess is not clean,mess
+lunch timing is too short,mess
+salad is not fresh,mess
+tea is served without sugar option,mess
+mess tables are sticky and unwashed,mess
+curd was spoiled,mess
+menu is not followed,mess
+quantity of food is very less,mess
+dinner was stale today,mess
+food is too spicy to eat,mess
+spoons are not available in mess,mess
+mess is very crowded at lunch,mess
+students got stomach ache after dinner,mess
+puri was hard and old,mess
+no vegetarian option on the special day,mess
+sweet dish promised on Sunday was missing,mess
+kitchen area looks unhygienic,mess
+flies all over the food counter,mess
+khana bilkul thanda tha,mess
+mess ka khana accha nahi hai,mess
+dal me paani zyada hota hai,mess
+roti kacchi mil rahi hai,mess
+nashta time par nahi milta,mess
+mess fans do not work while eating,mess
+hand wash basin in mess has no soap,mess
+food has a burnt smell,mess
+mess bill shows extra meals,mess
+serving counter opens late,mess
+wifi disconnects every few minutes,wifi
+no signal in my room,wifi
+network is down in the library,wifi
+unable to log in to the wifi portal,wifi
+internet speed too low for online classes,wifi
+lab computers have no internet,wifi
+wifi range does not reach the top floor,wifi
+router light is blinking red,wifi
+connected but no internet access,wifi
+wifi stops working after midnight,wifi
+device limit reached error on network,wifi
+college website not opening on campus wifi,wifi
+video lectures keep buffering,wifi
+lan port in the lab is broken,wifi
+new student has not received wifi login,wifi
+wifi is not available in the canteen,wifi
+network very slow during exam registration,wifi
+router was removed from our corridor,wifi
+internet outage since two days,wifi
+hotspot in seminar hall not working,wifi
+cannot upload assignment due to slow net,wifi
+wifi authentication keeps failing,wifi
+ethernet cable is damaged,wifi
+wifi nahi chal raha,wifi
+net bahut slow hai,wifi
+internet baar baar band ho jata hai,wifi
+password daalne par connect nahi hota,wifi
+room me signal nahi aata,wifi
+online test page froze because of network,wifi
+wifi login page does not load,wifi
+laptop shows limited connectivity,wifi
+server for student portal unreachable on wifi,wifi
+no internet in the reading room,wifi
+wifi works on phone but not on laptop,wifi
+routers need to be restarted daily,wifi
+fans in classroom are very slow,classroom
+not enough chairs for all students,classroom
+classroom is not cleaned in the morning,classroom
+mic in seminar hall is not working,classroom
+speakers make noise during lecture,classroom
+no markers or duster in class,classroom
+window of lecture room does not close,classroom
+lab computers are not booting,classroom
+smart board touch is not responding,classroom
+classroom door handle is broken,classroom
+timetable clash between two subjects in same room,classroom
+room is too small for our batch,classroom
+projector screen is torn,classroom
+HDMI cable is missing from podium,classroom
+switchboard in class is not working,classroom
+chemistry lab has no running water,classroom
+desks have no space to write,classroom
+class was locked at lecture time,classroom
+drawing hall tables are unstable,classroom
+lab equipment is not working,classroom
+software not installed on lab systems,classroom
+blackboard is not readable,classroom
+pigeons enter the classroom,classroom
+ceiling plaster falling in lecture hall,classroom
+no charging points in the lab,classroom
+projector kharab hai,classroom
+class me bench tuti hui hai,classroom
+lab ka computer on nahi ho raha,classroom
+fan nahi chal rahe class me,classroom
+teacher cannot be heard at the back,classroom
+lab keyboards have missing keys,classroom
+curtains missing so screen is not visible,classroom
+printer in computer lab is jammed,classroom
+classroom smells damp,classroom
+blinds in lecture hall are broken,classroom
+snake seen near the hostel,safety
+boundary wall is broken,safety
+CCTV camera near parking is not working,safety
+fire extinguisher is expired,safety
+short circuit and smoke from switchboard,safety
+outsiders roaming near girls hostel,safety
+path to hostel is completely dark,safety
+loose railing on the second floor,safety
+open manhole near the canteen,safety
+monkeys attacking students,safety
+my bag was stolen from the library,safety
+someone is following students near the gate,safety
+emergency exit is locked,safety
+gas leak smell near the kitchen,safety
+current shock from water cooler,safety
+broken glass lying on the walkway,safety
+speeding bikes inside the campus,safety
+gate is left open late at night,safety
+beehive near classroom window,safety
+unsafe construction material on the path,safety
+tree branch about to fall,safety
+slippery floor caused a student to fall,safety
+no first aid box in the lab,safety
+boys shouting comments outside the gate,safety
+visitor entry is not being checked,safety
+raat ko gate par guard nahi hota,safety
+campus me kutte peeche padte hain,safety
+bijli ka taar khula pada hai,safety
+andhera hone se darr lagta hai,safety
+unknown man asking students for details,safety
+sparks from the pole near hostel,safety
+security guard was sleeping on duty,safety
+ragging incident near the ground,safety
+stairs have no handrail,safety
+water logging near electric panel,safety
+exam fee receipt not generated,other
+marksheet has a spelling mistake,other
+attendance is marked wrong,other
+result is not updated on the portal,other
+bonafide certificate is pending,other
+fee was deducted twice,other
+library fine charged by mistake,other
+bus route does not cover our area,other
+photocopy shop charges too much,other
+canteen prices are too high,other
+parking space is not enough,other
+admit card not received,other
+no notice given about holiday,other
+placement cell is not replying,other
+internal marks not shared,other
+gym is closed for a month,other
+cultural fest budget not announced,other
+medical room has no doctor,other
+library closes too early,other
+syllabus copy not provided,other
+fee portal shows error on payment,other
+locker key was not given,other
+transfer certificate is delayed,other
+sports ground is not maintained,other
+club registration is not open,other
+bus pass renewal is pending,other
+scholarship amount not credited,other
+library me books nahi milti,other
+ID card abhi tak nahi mila,other
+bus kabhi time par nahi aati,other
+attendance galat lagi hai,other
+stationery shop is often closed,other
+alumni mentorship session cancelled without notice,other
+auditorium booking request not approved,other
+no drinking water near the playground,other
