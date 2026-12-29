@@ -2,6 +2,8 @@
 
 A Django app where students report campus issues and admins track and resolve them.
 
+**Live demo:** https://gargiarora.pythonanywhere.com
+
 ## Features
 - Student sign up, login and complaint tracking
 - Automatic category prediction (TF-IDF + logistic regression)
