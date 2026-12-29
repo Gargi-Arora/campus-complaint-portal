@@ -1,6 +1,7 @@
-from pathlib import Path
-import joblib
 from functools import lru_cache
+from pathlib import Path
+
+import joblib
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -8,6 +9,25 @@ try:
     from sentence_transformers import SentenceTransformer, util
 except ImportError:
     SentenceTransformer = None
+
+model = joblib.load(Path(__file__).parent / "category_model.joblib")
+
+HIGH_WORDS = ["fire", "shock", "exposed wire", "injury", "stranger", "theft",
+              "harass", "snake", "gas leak", "dogs"]
+MEDIUM_WORDS = ["not working", "broken", "leak", "stale", "insect", "no water"]
+
+
+def predict_category(text):
+    return str(model.predict([text])[0])
+
+
+def predict_urgency(text):
+    text = text.lower()
+    if any(word in text for word in HIGH_WORDS):
+        return "high"
+    if any(word in text for word in MEDIUM_WORDS):
+        return "medium"
+    return "low"
 
 
 @lru_cache(maxsize=1)
