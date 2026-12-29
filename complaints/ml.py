@@ -1,7 +1,8 @@
 from pathlib import Path
 import joblib
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
+from functools import lru_cache
+from sentence_transformers import SentenceTransformer, util
+
 
 model = joblib.load(Path(__file__).parent / "category_model.joblib")
 
@@ -20,12 +21,17 @@ def predict_urgency(text):
     if any(word in text for word in MEDIUM_WORDS):
         return "medium"
     return "low"
+@lru_cache(maxsize=1)
+def get_embedder():
+    return SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
+
+
 def find_duplicate(text, complaints):
     complaints = list(complaints)
     if not complaints:
         return None
     texts = [text] + [f"{c.title} {c.description}" for c in complaints]
-    vectors = TfidfVectorizer(stop_words="english").fit_transform(texts)
-    scores = cosine_similarity(vectors[0], vectors[1:])[0]
-    best = scores.argmax()
-    return complaints[best] if scores[best] >= 0.5 else None
+    vectors = get_embedder().encode(texts)
+    scores = util.cos_sim(vectors[0], vectors[1:])[0]
+    best = int(scores.argmax())
+    return complaints[best] if float(scores[best]) >= 0.65 else None
